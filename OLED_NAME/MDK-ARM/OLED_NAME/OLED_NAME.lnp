@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"oled_name\startup_stm32f103xe.o"
+"oled_name\delay.o"
+"oled_name\main.o"
+"oled_name\stm32f1xx_it.o"
+"oled_name\stm32f1xx_hal_msp.o"
+"oled_name\oled.o"
+"oled_name\chinese_font.o"
+"oled_name\stm32f1xx_hal_gpio_ex.o"
+"oled_name\stm32f1xx_hal_spi.o"
+"oled_name\stm32f1xx_hal.o"
+"oled_name\stm32f1xx_hal_rcc.o"
+"oled_name\stm32f1xx_hal_rcc_ex.o"
+"oled_name\stm32f1xx_hal_gpio.o"
+"oled_name\stm32f1xx_hal_dma.o"
+"oled_name\stm32f1xx_hal_cortex.o"
+"oled_name\stm32f1xx_hal_pwr.o"
+"oled_name\stm32f1xx_hal_flash.o"
+"oled_name\stm32f1xx_hal_flash_ex.o"
+"oled_name\stm32f1xx_hal_exti.o"
+"oled_name\stm32f1xx_hal_tim.o"
+"oled_name\stm32f1xx_hal_tim_ex.o"
+"oled_name\system_stm32f1xx.o"
+--strict --scatter "OLED_NAME\OLED_NAME.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "OLED_NAME.map" -o OLED_NAME\OLED_NAME.axf
