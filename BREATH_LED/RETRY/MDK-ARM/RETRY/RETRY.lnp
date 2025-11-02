@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"retry\startup_stm32f103xe.o"
+"retry\main.o"
+"retry\stm32f1xx_it.o"
+"retry\stm32f1xx_hal_msp.o"
+"retry\stm32f1xx_hal_gpio_ex.o"
+"retry\stm32f1xx_hal_tim.o"
+"retry\stm32f1xx_hal_tim_ex.o"
+"retry\stm32f1xx_hal.o"
+"retry\stm32f1xx_hal_rcc.o"
+"retry\stm32f1xx_hal_rcc_ex.o"
+"retry\stm32f1xx_hal_gpio.o"
+"retry\stm32f1xx_hal_dma.o"
+"retry\stm32f1xx_hal_cortex.o"
+"retry\stm32f1xx_hal_pwr.o"
+"retry\stm32f1xx_hal_flash.o"
+"retry\stm32f1xx_hal_flash_ex.o"
+"retry\stm32f1xx_hal_exti.o"
+"retry\system_stm32f1xx.o"
+--strict --scatter "RETRY\RETRY.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "RETRY.map" -o RETRY\RETRY.axf
